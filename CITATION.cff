@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this formalisation, please cite the paper and this repository."
+type: software
+title: "Computable abelian groups: a Lean formalisation"
+abstract: >-
+  A Lean 4 and Mathlib formalisation of the main results of the paper "Categoricity and
+  non-universality of computable abelian groups": every computably categorical abelian group is
+  relatively Delta^0_alpha-categorical for some computable ordinal alpha (Theorem A), the same for
+  finite computable dimension (Theorem B), and the non-universality of abelian groups (Theorem C).
+authors:
+  - family-names: Melnikov
+    given-names: Alexander G.
+    affiliation: Victoria University of Wellington
+version: 1.0.0
+license: Apache-2.0
+repository-code: "https://github.com/alexandergmelnikov/computable-abelian-groups-lean"
+keywords:
+  - Lean 4
+  - Mathlib
+  - formal verification
+  - computable structure theory
+  - computable categoricity
+  - abelian groups
+preferred-citation:
+  type: article
+  title: "Categoricity and non-universality of computable abelian groups"
+  authors:
+    - family-names: Melnikov
+      given-names: Alexander G.
+  year: 2026

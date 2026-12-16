@@ -1,0 +1,28 @@
+name = "ComputableAbelianGroups"
+version = "1.0.0"
+keywords = ["math", "computability", "abelian groups", "computable structure theory"]
+defaultTargets = ["AbelianCC"]
+# The files are plain (non-`module`) Lean files that import Mathlib, which uses the module system.
+# This declares that the mix is intended and silences Lake's per-import warning about it.
+allowNonModules = true
+
+[leanOptions]
+pp.unicode.fun = true # pretty-prints `fun a ↦ b`
+relaxedAutoImplicit = false
+weak.linter.mathlibStandardSet = true
+maxSynthPendingDepth = 3
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.37.0-rc1"
+
+# Parts I–V of the author's library of basic recursion theory (the parts the formalisation uses).
+[[lean_lib]]
+name = "RecTheBasics"
+globs = ["RecTheBasics.+"]
+
+# The formalisation of the paper.
+[[lean_lib]]
+name = "AbelianCC"
+globs = ["AbelianCC.+"]
